@@ -59,7 +59,7 @@ h2. Methods:
 
 Ex.:
 <pre><code>
-$('#sl1').mbsetVal(100);
-$('#sl1').mbgetVal(100);
+$('#sl1').mbsetVal(100); //set the value of the slider to a specific value.
+$('#sl1').mbgetVal(); //returns the actual value of the slider.
 </code></pre>
 
