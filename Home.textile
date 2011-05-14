@@ -23,11 +23,13 @@ h2. JS call for the menu:
 h2. HTML constructor for the header:
 
 <pre><code>
-    <div id="ex2" style="display:inline-block;position:relative;">
-      <div id="R" class="mb_slider {rangeColor:'red',negativeColor:'#ffcc00', startAt:100, grid:1, maxVal:255}" style="display:inline-block;"></div><br>
-      <div id="G" class="mb_slider {rangeColor:'lime',negativeColor:'#ffcc00', startAt:45, grid:1, maxVal:255}" style="display:inline-block;"></div><br>
-      <div id="B" class="mb_slider {rangeColor:'blue',negativeColor:'#ffcc00', startAt:74, grid:1, maxVal:255}" style="display:inline-block;"></div>
-    </div>
+
+<div id="ex2" style="display:inline-block;position:relative;">
+<div id="R" class="mb_slider {rangeColor:'red',negativeColor:'#ffcc00', startAt:100, grid:1, maxVal:255}" style="display:inline-block;"></div><br>
+<div id="G" class="mb_slider {rangeColor:'lime',negativeColor:'#ffcc00', startAt:45, grid:1, maxVal:255}" style="display:inline-block;"></div><br>
+<div id="B" class="mb_slider {rangeColor:'blue',negativeColor:'#ffcc00', startAt:74, grid:1, maxVal:255}" style="display:inline-block;"></div>
+</div>
+
 </code></pre>
 
 h2. Parameters:
