@@ -45,12 +45,12 @@ h2. Parameters:
 
 h2. Metadata parameters:
 
-rangeColor: (string) - the color of the range bar
-negativeColor: (string) - the color of the negative range bar
-startAt: (int) - the start position of the slider
-grid: (int) - the step interval for the slider 
-maxVal: (int) - the max value for the slider 
-minVal: (int) - the min value for the slider
+<b>rangeColor</b>: (string) - the color of the range bar
+<b>negativeColor</b>: (string) - the color of the negative range bar
+<b>startAt</b>: (int) - the start position of the slider
+<b>grid</b>: (int) - the step interval for the slider 
+<b>maxVal</b>: (int) - the max value for the slider 
+<b>minVal</b>: (int) - the min value for the slider
 
 h2. Methods:
 
