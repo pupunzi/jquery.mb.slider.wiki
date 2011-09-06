@@ -1,5 +1,5 @@
 h1. jquery.mb.valueSlider
-
+хуй
 
 [[ http://dl.dropbox.com/u/1976976/gitHub//mb.valueSlider.jpg ]]
 
