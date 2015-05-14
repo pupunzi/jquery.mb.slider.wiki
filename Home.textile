@@ -39,7 +39,7 @@ h2. Parameters:
 <b>minVal</b>: (int) - set the min value for the slider 
 <b>grid</b>: (int) - set the step interval for the slider 
 <b>showVal</b>: (boolean) - define if the actual value of the slider is shown
-<b>formatValue</b>: (function) - A function that returns the formatted original value for the display
+<b>formatValue</b>: function(val){} - A function that returns the formatted original value for the display
 <b>onSlideLoad</b>: function(o){} - a callback fired once the slider is initialized
 <b>onStart</b>: function(o){} - a callback fired once the slider start sliding
 <b>onSlide</b>: function(o){} - a callback fired once the slider slids
