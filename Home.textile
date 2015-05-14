@@ -16,6 +16,10 @@ h2. JS call for the menu:
 <pre><code>
       $("#ex2 .mb_slider").mbSlider({
         maxVal:255,
+        formatValue: function (val) {
+          var formatVal = new Date(val).format("dd/m/yy");
+          return formatVal;
+        },
         onSlideLoad:function(){changeColor($("#R").mbgetVal(),$("#G").mbgetVal(),$("#B").mbgetVal());},
         onSlide:function(){changeColor($("#R").mbgetVal(),$("#G").mbgetVal(),$("#B").mbgetVal());}
       });
