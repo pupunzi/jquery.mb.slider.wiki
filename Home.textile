@@ -14,25 +14,21 @@ h2. Dependencies:
 h2. JS call for the menu:
 
 <pre><code>
-      $("#ex2 .mb_slider").mbSlider({
+      $("#ex2 > div").mbSlider({
         maxVal:255,
-        formatValue: function (val) {
-          var formatVal = new Date(val).format("dd/m/yy");
-          return formatVal;
-        },
         onSlideLoad:function(){changeColor($("#R").mbgetVal(),$("#G").mbgetVal(),$("#B").mbgetVal());},
         onSlide:function(){changeColor($("#R").mbgetVal(),$("#G").mbgetVal(),$("#B").mbgetVal());}
       });
 </code></pre>
 
-h2. HTML constructor for the header:
+h2. HTML constructor:
 
 <pre><code>
 
-<div id="ex2" style="display:inline-block;position:relative;">
-<div id="R" class="mb_slider" data-property="{rangeColor:'red',negativeColor:'#ffcc00', startAt:100, grid:1, maxVal:255}" style="display:inline-block;"></div><br>
-<div id="G" class="mb_slider" data-property="{rangeColor:'lime',negativeColor:'#ffcc00', startAt:45, grid:1, maxVal:255}" style="display:inline-block;"></div><br>
-<div id="B" class="mb_slider" data-property="{rangeColor:'blue',negativeColor:'#ffcc00', startAt:74, grid:1, maxVal:255}" style="display:inline-block;"></div>
+<div style="display:inline-block;position:relative;">
+<div id="R" data-property="{rangeColor:'red',negativeColor:'#ffcc00', startAt:100, grid:1, maxVal:255}"></div><br>
+<div id="G" data-property="{rangeColor:'lime',negativeColor:'#ffcc00', startAt:45, grid:1, maxVal:255}"></div><br>
+<div id="B" data-property="{rangeColor:'blue',negativeColor:'#ffcc00', startAt:74, grid:1, maxVal:255}"></div>
 </div>
 
 </code></pre>
@@ -69,3 +65,30 @@ $('#sl1').mbsetVal(100); //set the value of the slider to a specific value.
 $('#sl1').mbgetVal(); //returns the actual value of the slider.
 </code></pre>
 
+h2. Format the values:
+
+You can format the displayed values using the "formatValue" parameter. For example if your slider shows a range of dates you need to pass to the slider the time in milliseconds but you want to show the date:
+
+**The initializer:**
+
+<pre><code>
+      $("#s0").mbSlider({
+        showVal: true,
+        formatValue: function (val) {
+          var formatVal = new Date(val).format("dd/m/yy");
+          return formatVal;
+        },
+        onStop: function (o) {
+          var val = $(o).mbgetVal();
+          console.debug($(o).mbgetVal()) //milliseconds
+          console.debug(new Date(val).format("dd/m/yy")) //formatted date
+        }
+      });
+</code></pre>
+
+**The HTML code:**
+
+<pre><code>
+<div style="display:inline-block;position:relative;">
+<div id="s0" data-property="{rangeColor:'red',negativeColor:'#ffcc00', startAt:100, grid:1, maxVal:255}"></div>
+</code></pre>
