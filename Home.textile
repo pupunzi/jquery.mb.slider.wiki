@@ -89,6 +89,5 @@ You can format the displayed values using the "formatValue" parameter. For examp
 **The HTML code:**
 
 <pre><code>
-<div style="display:inline-block;position:relative;">
 <div id="s0" data-property="{rangeColor:'red',negativeColor:'#ffcc00', startAt:100, grid:1, maxVal:255}"></div>
 </code></pre>
