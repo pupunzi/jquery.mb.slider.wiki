@@ -1,4 +1,4 @@
-h1. jquery.mb.valueSlider
+h1. jquery.mb.slider
 
 [[ http://dl.dropbox.com/u/1976976/gitHub//mb.valueSlider.jpg ]]
 
