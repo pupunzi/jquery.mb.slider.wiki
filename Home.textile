@@ -1,6 +1,6 @@
 h1. jquery.mb.slider
 
-[[ http://dl.dropbox.com/u/1976976/gitHub//mb.valueSlider.jpg ]]
+[[ https://pupunzi.com/gitHub/mbslider/mbslider.png ]]
 
 jquery.mb.valueSlider let you set a range between two numbers (positive or negative) and catch a value by dragging a cursor.
 
